@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentasi Interaktif: KEUDA KEREN</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f0f4f8;
+        }
+        .slide {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.6s ease-in-out;
+        }
+        .slide.active {
+            display: flex;
+            opacity: 1;
+        }
+        .font-serif {
+            font-family: 'Merriweather', serif;
+        }
+        .fade-in {
+            animation: fadeIn 2s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .word-cloud-item {
+            display: inline-block;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex flex-col items-center justify-center min-h-screen p-4 overflow-hidden">
+
+    <!-- Container Utama Presentasi -->
+    <div id="presentation-container" class="w-full max-w-5xl aspect-[16/9] bg-white rounded-xl shadow-2xl flex flex-col relative overflow-hidden">
+        
+        <!-- Konten Slide -->
+        <main class="flex-grow w-full h-full flex items-center justify-center">
+            
+            <!-- Slide 1: Pembuka -->
+            <div class="slide active w-full h-full flex-col items-center justify-center bg-cover bg-center text-white text-center p-8" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1620766165236-add4585e7a9e?q=80&w=1974&auto=format&fit=crop');">
+                <div class="fade-in">
+                    <h1 class="font-serif text-5xl md:text-7xl font-bold leading-tight">Setiap Helai Benang Itu Penting.</h1>
+                    <p class="mt-6 font-serif text-2xl md:text-3xl opacity-90">Begitu pula setiap rupiah dalam anggaran kita.</p>
+                    <p class="mt-12 text-xl md:text-2xl font-semibold animate-pulse">Pertanyaannya... sudahkah kita menenunnya menjadi sebuah mahakarya untuk rakyat NTT?</p>
+                </div>
+            </div>
+
+            <!-- Slide 2: Interaksi Pembuka (Live Poll) -->
+            <div class="slide w-full h-full flex-col items-center justify-center p-8 bg-gray-50 text-gray-800">
+                 <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-blue-800">Mari kita jujur sejenak.</h2>
+                 <p class="text-xl md:text-2xl font-semibold text-center mb-12">Dalam <span class="text-blue-600">SATU KATA</span>, bagaimana perasaan Anda tentang proses pengelolaan anggaran kita saat ini?</p>
+                 <div class="text-center w-full max-w-2xl">
+                    <span class="word-cloud-item text-5xl text-red-600 opacity-90 font-bold m-2" style="transform: rotate(-5deg);">Rumit</span>
+                    <span class="word-cloud-item text-3xl text-gray-500 opacity-70 font-semibold m-3">Birokratis</span>
+                    <span class="word-cloud-item text-6xl text-red-700 opacity-100 font-bold m-4" style="transform: rotate(3deg);">Kaku</span>
+                    <span class="word-cloud-item text-4xl text-gray-600 opacity-80 font-semibold m-2">Lama</span>
+                    <span class="word-cloud-item text-3xl text-gray-500 opacity-70 font-semibold m-3">Tidak Jelas</span>
+                    <span class="word-cloud-item text-2xl text-gray-400 opacity-60 m-4" style="transform: rotate(-2deg);">Prosedural</span>
+                    <span class="word-cloud-item text-4xl text-gray-600 opacity-80 font-semibold m-2">Terpusat</span>
+                 </div>
+            </div>
+
+            <!-- Slide 3: Masalah Utama -->
+            <div class="slide w-full h-full flex-col items-center justify-center p-8 bg-gray-50 text-gray-800">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 text-red-800">Akar Masalahnya adalah "Belanja yang Belum Pro-Perubahan"</h2>
+                <div class="flex flex-col items-center w-full">
+                    <!-- Batang Pohon -->
+                    <div class="w-8 h-32 bg-yellow-900 rounded-t-lg"></div>
+                     <!-- Akar -->
+                    <div class="w-full max-w-3xl grid grid-cols-2 md:grid-cols-4 gap-4 text-center mt-2">
+                        <div class="border-t-4 border-yellow-900 pt-2"><strong class="text-red-700">Belanja Tidak Efisien</strong></div>
+                        <div class="border-t-4 border-yellow-900 pt-2"><strong class="text-red-700">Ketergantungan Dana Pusat</strong></div>
+                        <div class="border-t-4 border-yellow-900 pt-2"><strong class="text-red-700">Sistem Kaku</strong></div>
+                        <div class="border-t-4 border-yellow-900 pt-2"><strong class="text-red-700">Kurang Transparan</strong></div>
+                    </div>
+                </div>
+                 <!-- Kanopi Pohon dan Buah -->
+                <div class="relative mt-[-1rem] mb-4">
+                    <div class="w-64 h-32 md:w-96 md:h-48 bg-red-200 rounded-full flex items-center justify-center text-center p-4">
+                       <span class="text-red-800 font-bold text-lg">Dampak yang Hilang</span>
+                    </div>
+                    <div class="absolute top-0 -left-12 bg-red-100 text-red-700 text-sm px-2 py-1 rounded-full shadow">Pembangunan Lambat</div>
+                    <div class="absolute top-10 -right-10 bg-red-100 text-red-700 text-sm px-2 py-1 rounded-full shadow">Stunting</div>
+                    <div class="absolute bottom-0 left-0 bg-red-100 text-red-700 text-sm px-2 py-1 rounded-full shadow">Infrastruktur Rusak</div>
+                </div>
+                 <p class="text-xl md:text-2xl text-center font-semibold mt-4">Setiap rupiah yang tidak efisien adalah <span class="text-red-700">kesempatan yang terbuang</span> untuk masyarakat kita.</p>
+            </div>
+
+            <!-- Slide 4: Solusi -->
+            <div class="slide w-full h-full flex-col items-center justify-center p-8 bg-blue-800 text-white">
+                <h2 class="text-4xl md:text-5xl font-bold text-center mb-12">Bagaimana jika kita mengubah cara kerja kita?</h2>
+                <p class="text-2xl mb-12">Kita perkenalkan filosofi baru: <span class="font-bold text-yellow-300 text-3xl">KEUDA KEREN</span></p>
+                <div class="grid md:grid-cols-3 gap-8 w-full max-w-4xl text-center">
+                    <div class="bg-white/20 p-6 rounded-lg backdrop-blur-sm">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto mb-4 text-yellow-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg>
+                        <h3 class="text-2xl font-bold mb-2">KREATIF</h3>
+                        <p>Berani mencari jalan baru, bukan hanya mengikuti jejak lama.</p>
+                    </div>
+                     <div class="bg-white/20 p-6 rounded-lg backdrop-blur-sm">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto mb-4 text-yellow-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a2 2 0 01-2-2V7a2 2 0 012-2h2.586a1 1 0 01.707.293l2.414 2.414a1 1 0 01.293.707V10a2 2 0 01-2 2h-2M9 12H7" /></svg>
+                        <h3 class="text-2xl font-bold mb-2">RESPONSIF</h3>
+                        <p>Cepat tanggap terhadap data dan kebutuhan rakyat.</p>
+                    </div>
+                     <div class="bg-white/20 p-6 rounded-lg backdrop-blur-sm">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto mb-4 text-yellow-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                        <h3 class="text-2xl font-bold mb-2">EFISIEN</h3>
+                        <p>Memastikan setiap rupiah memberikan hasil maksimal.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Visi Bersama -->
+            <div class="slide w-full h-full flex-col items-center justify-center bg-cover bg-center text-white text-center p-8" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1601416576834-b2a5de39d375?q=80&w=2070&auto=format&fit=crop');">
+                <h2 class="text-3xl md:text-4xl font-semibold opacity-90 mb-4">VISI KITA BERSAMA</h2>
+                <p class="font-serif text-5xl md:text-7xl font-bold leading-tight shadow-lg">"Anggaran Daerah Cerdas, Rakyat Sejahtera. Kinerja Optimal."</p>
+            </div>
+
+             <!-- Slide 6: Strategi Aksi - Simulasi -->
+            <div class="slide w-full h-full flex-col items-center justify-around p-8 bg-gray-50 text-gray-800">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-800">Studi Kasus Cepat: Anda Pengambil Keputusan!</h2>
+                <div class="bg-blue-100 border-l-4 border-blue-500 text-blue-700 p-4 rounded-lg my-6 w-full max-w-3xl">
+                    <p class="font-bold">SITUASI:</p>
+                    <p>Di bulan September, Anda menemukan ada potensi SILPA sebesar <span class="font-bold">10 Miliar Rupiah</span> dari sebuah program yang penyerapannya lambat.</p>
+                </div>
+                <div class="w-full max-w-3xl">
+                    <h3 class="text-2xl font-semibold text-center mb-6">Apa yang akan Anda lakukan?</h3>
+                    <div class="grid md:grid-cols-3 gap-4 text-center">
+                        <div class="p-4 border-2 border-gray-300 rounded-lg hover:border-red-500 hover:bg-red-50 cursor-pointer transition">
+                            <h4 class="font-bold text-lg text-red-700">Opsi A (Jalan Lama)</h4>
+                            <p class="text-sm">Biarkan saja, akan menjadi SILPA di akhir tahun.</p>
+                        </div>
+                        <div class="p-4 border-2 border-gray-300 rounded-lg hover:border-red-500 hover:bg-red-50 cursor-pointer transition">
+                            <h4 class="font-bold text-lg text-red-700">Opsi B (Jalan Lama)</h4>
+                            <p class="text-sm">Percepat belanja yang mudah (perjalanan dinas, ATK).</p>
+                        </div>
+                        <div class="p-4 border-4 border-green-500 bg-green-50 rounded-lg cursor-pointer transform scale-105 shadow-lg">
+                            <h4 class="font-bold text-lg text-green-800">Opsi C (Jalan KEUDA KEREN)</h4>
+                            <p class="text-sm">Lakukan pergeseran anggaran proaktif untuk program prioritas lain yang lebih mendesak.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Pilar Aksi -->
+            <div class="slide w-full h-full flex-col items-center justify-center p-8 bg-gray-100">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-gray-800">Dua Pilar Aksi Strategis Kita</h2>
+                <div class="flex flex-col md:flex-row gap-8 w-full max-w-4xl">
+                    <!-- Pilar 1 -->
+                    <div class="flex-1 bg-white p-8 rounded-lg shadow-lg border-t-4 border-blue-600">
+                        <h3 class="text-2xl font-bold text-blue-800 mb-4 text-center">Pilar 1: Merapikan Rumah Kita (Internal)</h3>
+                        <ul class="space-y-4 text-lg">
+                            <li class="flex items-start"><span class="text-2xl mr-3">🕵️‍♂️</span><div><strong class="block">Aksi "Berburu Pemborosan"</strong><span class="text-sm text-gray-600">Melalui <i>Spending Review</i> sistematis</span></div></li>
+                            <li class="flex items-start"><span class="text-2xl mr-3">🛡️</span><div><strong class="block">Standar Biaya Anti Mark-Up</strong><span class="text-sm text-gray-600">Dengan SSH & ASB yang dinamis</span></div></li>
+                            <li class="flex items-start"><span class="text-2xl mr-3">🔄</span><div><strong class="block">Manajemen SILPA Proaktif</strong><span class="text-sm text-gray-600">Mengubah dana mati jadi produktif</span></div></li>
+                        </ul>
+                    </div>
+                    <!-- Pilar 2 -->
+                    <div class="flex-1 bg-white p-8 rounded-lg shadow-lg border-t-4 border-green-600">
+                        <h3 class="text-2xl font-bold text-green-800 mb-4 text-center">Pilar 2: Membuka Jendela (Eksternal)</h3>
+                         <ul class="space-y-4 text-lg">
+                            <li class="flex items-start"><span class="text-2xl mr-3">📊</span><div><strong class="block">Dashboard Keuangan Publik</strong><span class="text-sm text-gray-600">Data real-time & mudah dibaca</span></div></li>
+                            <li class="flex items-start"><span class="text-2xl mr-3">📢</span><div><strong class="block">Kampanye "Bedah APBD"</strong><span class="text-sm text-gray-600">Meningkatkan literasi keuangan rakyat</span></div></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+             <!-- Slide 8: Peta Jalan -->
+            <div class="slide w-full h-full flex-col items-center justify-center p-8 bg-white">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-gray-800">Perjalanan Kita dalam 2 Tahun</h2>
+                <div class="w-full max-w-4xl">
+                    <!-- Timeline Line -->
+                    <div class="relative h-1 bg-gray-300">
+                         <!-- Milestone 1 -->
+                        <div class="absolute top-1/2 -translate-y-1/2 left-0 w-6 h-6 rounded-full bg-blue-600 border-4 border-white shadow-md">
+                            <div class="absolute -top-16 left-1/2 -translate-x-1/2 w-48 text-center bg-blue-100 p-2 rounded-md shadow-sm">
+                                <h4 class="font-bold text-blue-800">FONDASI</h4>
+                                <p class="text-sm text-blue-700">2 Bulan Pertama</p>
+                            </div>
+                        </div>
+                         <!-- Milestone 2 -->
+                        <div class="absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 w-6 h-6 rounded-full bg-blue-600 border-4 border-white shadow-md">
+                            <div class="absolute top-10 left-1/2 -translate-x-1/2 w-48 text-center bg-blue-100 p-2 rounded-md shadow-sm">
+                                <h4 class="font-bold text-blue-800">AKSELERASI</h4>
+                                <p class="text-sm text-blue-700">Hingga 1 Tahun</p>
+                            </div>
+                        </div>
+                         <!-- Milestone 3 -->
+                        <div class="absolute top-1/2 -translate-y-1/2 right-0 w-6 h-6 rounded-full bg-blue-600 border-4 border-white shadow-md">
+                            <div class="absolute -top-16 left-1/2 -translate-x-1/2 w-48 text-center bg-blue-100 p-2 rounded-md shadow-sm">
+                                <h4 class="font-bold text-blue-800">PELEMBAGAAN</h4>
+                                <p class="text-sm text-blue-700">Hingga 2 Tahun</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 9: Komitmen -->
+            <div class="slide w-full h-full flex-col items-center justify-center p-8 text-center bg-gray-800 text-white">
+                <img src="https://placehold.co/200x200/FFFFFF/334155?text=KITA" class="rounded-full mx-auto mb-8" alt="[Gambar tangan-tangan yang saling bergenggaman]">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Ini Bukan Proyek Saya.</h2>
+                <h2 class="text-4xl md:text-5xl font-bold text-yellow-300">Ini adalah Gerakan KITA.</h2>
+                <p class="max-w-3xl mx-auto mt-8 text-xl opacity-90">Keberhasilan KEUDA KEREN bergantung pada partisipasi aktif dari setiap Kepala OPD, perencana, dan seluruh ASN. Mari kita menjadi generasi yang mewariskan sistem keuangan yang lebih baik bagi NTT.</p>
+            </div>
+            
+            <!-- Slide 10: Penutup -->
+            <div class="slide w-full h-full flex-col items-center justify-center bg-cover bg-center text-white text-center p-8" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1619024098487-526ab6b8e388?q=80&w=2070&auto=format&fit=crop');">
+                 <div class="fade-in">
+                    <h2 class="font-serif text-4xl md:text-6xl font-bold leading-tight">Mari kita bersama-sama menenun masa depan NTT yang lebih sejahtera.</h2>
+                    <p class="mt-6 font-serif text-2xl md:text-3xl opacity-90">Setiap helai benangnya, setiap rupiahnya, kita pastikan bermakna.</p>
+                    <p class="mt-12 text-2xl md:text-3xl font-bold text-yellow-300">Apakah Anda Siap Memulai Tenunan Ini Bersama?</p>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Navigasi -->
+        <footer class="absolute bottom-0 left-0 right-0 p-4 bg-black/30 backdrop-blur-sm">
+            <div class="flex justify-between items-center text-white max-w-5xl mx-auto">
+                <button id="prevBtn" class="px-4 py-2 rounded-md bg-white/20 hover:bg-white/40 transition">Sebelumnya</button>
+                <div id="slide-counter" class="text-sm font-semibold">Slide 1 / 10</div>
+                <button id="nextBtn" class="px-4 py-2 rounded-md bg-white/20 hover:bg-white/40 transition">Berikutnya</button>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const slideCounter = document.getElementById('slide-counter');
+        let currentSlide = 0;
+        const totalSlides = slides.length;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.remove('active');
+            });
+            slides[index].classList.add('active');
+            slideCounter.textContent = `Slide ${index + 1} / ${totalSlides}`;
+            
+            // Mengatur visibilitas tombol navigasi
+            prevBtn.style.visibility = index === 0 ? 'hidden' : 'visible';
+            nextBtn.style.visibility = index === totalSlides - 1 ? 'hidden' : 'visible';
+        }
+
+        function nextSlide() {
+            if (currentSlide < totalSlides - 1) {
+                currentSlide++;
+                showSlide(currentSlide);
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 0) {
+                currentSlide--;
+                showSlide(currentSlide);
+            }
+        }
+
+        nextBtn.addEventListener('click', nextSlide);
+        prevBtn.addEventListener('click', prevSlide);
+        
+        // Navigasi menggunakan tombol panah keyboard
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight') {
+                nextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                prevSlide();
+            }
+        });
+
+        // Inisialisasi slide pertama
+        showSlide(currentSlide);
+    </script>
+
+</body>
+</html>
